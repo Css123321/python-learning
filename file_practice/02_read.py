@@ -1,4 +1,4 @@
-# ============================================
+﻿# ============================================
 # 第 2 步：读文件
 # 运行：python 02_read.py
 # 前提：先跑过 01_write.py，确保 note.txt 存在
@@ -20,6 +20,8 @@ with open("note.txt", "r", encoding="utf-8") as f:
         print(f"第 {n} 行: {line.strip()}")
 
 print(f"总共 {n} 行")
+
+print(len(content))
 
 # ---------- 改一改 ----------
 # 1. 把 f.read() 换成 f.readlines()，看看返回什么类型
