@@ -1,0 +1,8 @@
+﻿# 练习运行时生成的临时文件
+note.txt
+css.txt
+scores.txt
+test_append.txt
+word_count.txt
+result.txt
+__pycache__/
