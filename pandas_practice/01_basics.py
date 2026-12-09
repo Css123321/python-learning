@@ -1,13 +1,16 @@
-# ============================================
+﻿# ============================================
 # pandas 第 1 步：把 CSV 读进来，看懂它
 # 运行：先 cd pandas_practice，再 python 01_basics.py
 # ============================================
 
 import pandas as pd
+from pathlib import Path
+
+BASE_DIR = Path(__file__).parent
 
 # 读 CSV 成一个"表格"（DataFrame）
 # encoding="utf-8" 和文件读写课里学到的一样，防止中文乱码
-df = pd.read_csv("students.csv", encoding="utf-8")
+df = pd.read_csv(BASE_DIR / "students.csv", encoding="utf-8")
 
 print("===== 前 3 行 =====")
 print(df.head(3))

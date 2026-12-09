@@ -1,11 +1,14 @@
-# ============================================
+﻿# ============================================
 # pandas 第 3 步：分组统计（数据分析的灵魂）
 # 运行：python 03_groupby.py
 # ============================================
 
 import pandas as pd
+from pathlib import Path
 
-df = pd.read_csv("students.csv", encoding="utf-8")
+BASE_DIR = Path(__file__).parent
+
+df = pd.read_csv(BASE_DIR / "students.csv", encoding="utf-8")
 df["总分"] = df["语文"] + df["数学"] + df["英语"]
 df["平均分"] = df["总分"] / 3
 

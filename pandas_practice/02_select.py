@@ -1,11 +1,14 @@
-# ============================================
+﻿# ============================================
 # pandas 第 2 步：选列、筛选、排序、新增列
 # 运行：python 02_select.py
 # ============================================
 
 import pandas as pd
+from pathlib import Path
 
-df = pd.read_csv("students.csv", encoding="utf-8")
+BASE_DIR = Path(__file__).parent
+
+df = pd.read_csv(BASE_DIR / "students.csv", encoding="utf-8")
 
 print("===== ① 选一列 =====")
 print(df["语文"])
